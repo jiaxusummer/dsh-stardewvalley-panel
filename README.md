@@ -5,6 +5,13 @@
 
 > 以下各节均在作者原 README 的基础上整理：保留原说明中仍然成立的部分（模组用法、工具清单、配置项、攻略、费用、已知限制、编译方式），并补充本 fork 新增的 DSH 插件功能。两者表述不一致时，以 `docs/ops.md` 为准。
 
+## DSH 兼容
+
+支持 DSH `0.2.2-rc.1` 至 `0.3.0-rc.x`（`engines.dsh: >=0.2.2-rc.1 <0.4.0-0`）。
+
+- 0.3.0 起客户端用 React 19、设置壳拆分，本插件的设置页（`settings.section`）与客户端注入（`@deepseek-ai/dsh-client-ui-slots`）照旧；`@deepseek-ai/schemastery` 3.18.4 的 peer 范围可被宿主自带的 3.20.0 满足。
+- 0.1.4 已在 0.3.0-rc.2 上以 active 加载；0.1.5 仅版本号与文档更新、代码未变。
+
 ## 包里带的模组版本
 
 发布包里 `release/BlindWhaleFarmer/` 带的是 **1.1.13**——这是我们自己测过、在游戏里跑通的那个版本。
@@ -13,7 +20,7 @@
 
 ## 这个 fork 改了什么
 
-包名 `dsh-stardewvalley-panel`（原 `dsh-stardew-blind-whale-farmer`），版本 `0.1.0`。改动全在 DSH 插件这一侧，模组本体（C#）没有动。
+包名 `dsh-stardewvalley-panel`（原 `dsh-stardew-blind-whale-farmer`），版本 `0.1.5`。改动全在 DSH 插件这一侧，模组本体（C#）没有动。
 
 **面板**
 
