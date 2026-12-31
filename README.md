@@ -7,10 +7,11 @@
 
 ## DSH 兼容
 
-支持 DSH `0.2.2-rc.1` 至 `0.3.0-rc.x`（`engines.dsh: >=0.2.2-rc.1 <0.4.0-0`）。
+支持 DSH `0.2.2-rc.1` 至 `0.4.0-rc.2`（`engines.dsh: >=0.2.2-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0`）。
 
 - 0.3.0 起客户端用 React 19、设置壳拆分，本插件的设置页（`settings.section`）与客户端注入（`@deepseek-ai/dsh-client-ui-slots`）照旧；`@deepseek-ai/schemastery` 3.18.4 的 peer 范围可被宿主自带的 3.20.0 满足。
 - 0.1.4 已在 0.3.0-rc.2 上以 active 加载；0.1.5 仅版本号与文档更新、代码未变。
+- **0.1.6**：支持 DSH 0.4.0-rc.2（`engines.dsh` 同时含 0.3.0-rc.5 与 0.4.0-rc.2；`dsh-pet` 等配置字段照旧）。0.4.0-rc.2 上插件已加载为 active，`agentPresets`/`agents`/`tools` 等宿主服务仍存在；未在 rc.2 上启动游戏做端到端实跑。
 
 ## 包里带的模组版本
 
